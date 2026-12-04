@@ -10,9 +10,13 @@ set_website_style("water")
 add_website_css("""
     body {
         background: linear-gradient(135deg, #eaf6ff 0%, #f8fbff 100%);
+        color: #111111;
+    }
+    p, label, li, div, span {
+        color: #111111;
     }
     h1, h2, h3 {
-        color: #174a7e;
+        color: #111111;
     }
     button {
         background-color: #1769aa;
@@ -27,6 +31,8 @@ add_website_css("""
         background-color: #0f4f86;
     }
     input, select {
+        color: #111111;
+        background-color: #ffffff;
         border: 1px solid #9bbbd5;
         border-radius: 6px;
         padding: 8px;
