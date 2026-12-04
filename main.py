@@ -6,39 +6,25 @@ from drafter import *
 set_website_title("Shirt Size Finder")
 set_website_style("water")
 
-# Extra styling to make the site feel brighter while keeping it simple.
+# Styling 
 add_website_css("""
     body {
-        background: linear-gradient(135deg, #eaf6ff 0%, #f8fbff 100%);
-        color: #111111;
-    }
-    p, label, li, div, span {
-        color: #111111;
-    }
-    h1, h2, h3 {
-        color: #111111;
-    }
-    button {
-        background-color: #1769aa;
-        color: white;
-        border: none;
-        border-radius: 8px;
-        padding: 10px 16px;
-        margin: 6px 4px;
-        font-weight: bold;
-    }
-    button:hover {
-        background-color: #0f4f86;
-    }
-    input, select {
-        color: #111111;
-        background-color: #ffffff;
-        border: 1px solid #9bbbd5;
-        border-radius: 6px;
-        padding: 8px;
-        margin: 5px 0 12px 0;
-    }
-""")
+    color: #000000 !important;
+}
+
+p, label, li, div, span {
+    color: #000000 !important;
+    opacity: 1 !important;
+}
+
+h1, h2, h3 {
+    color: #2f4f7f !important;
+}
+
+input, select {
+    color: #000000 !important;
+    background-color: #ffffff !important;
+}
 
 set_site_information(
     author="Andy Arrighi",
